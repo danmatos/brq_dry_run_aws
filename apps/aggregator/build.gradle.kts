@@ -19,7 +19,7 @@ dependencies {
     implementation("software.amazon.msk:aws-msk-iam-auth:2.3.4")
     
     // JSON Processing
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.16.1")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.20.0")
     implementation("com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.16.1")
     
     // Logging

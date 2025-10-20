@@ -40,7 +40,7 @@ dependencies {
     testImplementation("io.kotest:kotest-framework-datatest:6.0.4")
     
     // Mocking
-    testImplementation("io.mockk:mockk:1.13.8")
+    testImplementation("io.mockk:mockk:1.14.6")
     testImplementation("com.ninja-squad:springmockk:4.0.2")
     
     // TestContainers for integration testing

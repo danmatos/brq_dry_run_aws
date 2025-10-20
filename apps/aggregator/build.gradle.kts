@@ -49,7 +49,7 @@ dependencies {
     testImplementation("org.testcontainers:localstack:1.21.3")
     
     // Async testing support
-    testImplementation("org.awaitility:awaitility-kotlin:4.2.0")
+    testImplementation("org.awaitility:awaitility-kotlin:4.3.0")
 }
 
 java {

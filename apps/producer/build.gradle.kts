@@ -47,7 +47,7 @@ dependencies {
     testImplementation("org.testcontainers:kafka:1.21.3")
     testImplementation("io.kotest:kotest-runner-junit5:6.0.4")
     testImplementation("io.kotest:kotest-assertions-core:6.0.4")
-    testImplementation("org.awaitility:awaitility-kotlin:4.2.0")
+    testImplementation("org.awaitility:awaitility-kotlin:4.3.0")
 }
 
 java {

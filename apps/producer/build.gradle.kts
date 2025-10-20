@@ -34,7 +34,7 @@ dependencies {
     // Logging
     implementation("io.github.microutils:kotlin-logging-jvm:3.0.5")
     implementation("net.logstash.logback:logstash-logback-encoder:8.1")
-    implementation("com.github.loki4j:loki-logback-appender:2.0.0")
+    implementation("com.github.loki4j:loki-logback-appender:2.0.1")
     
     // Test dependencies
     testImplementation("org.springframework.boot:spring-boot-starter-test")

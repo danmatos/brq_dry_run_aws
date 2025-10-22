@@ -30,7 +30,7 @@ module "vpc" {
 #########################
 module "eks" {
   source  = "terraform-aws-modules/eks/aws"
-  version = "21.4.0"
+  version = "21.6.1"
 
   cluster_name    = "${local.name}-eks"
   cluster_version = var.eks_version

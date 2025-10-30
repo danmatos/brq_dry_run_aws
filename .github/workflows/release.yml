@@ -334,7 +334,7 @@ jobs:
       uses: actions/checkout@v4
 
     - name: 📥 Download Release Artifacts
-      uses: actions/download-artifact@v3
+      uses: actions/download-artifact@v6
       with:
         path: artifacts/
 
